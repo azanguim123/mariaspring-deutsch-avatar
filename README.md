@@ -33,11 +33,12 @@ mariaspring-deutsch-avatar/
 │   ├── config.py                 # Configuration et chemins du projet
 │   ├── prompt_builder.py         # Construction dynamique du prompt système
 │   ├── dialogue_engine.py        # Pipeline oral (STT -> LLM -> TTS)
-│   ├── avatar_controller.py      # Gestion et animation de l'avatar [en cours]
+│   ├── avatar_controller.py      # Avatar SVG animé (repos / écoute / réflexion / parole)
 │   └── app.py                    # Application principale [en cours]
 └── tests/
     ├── test_prompt_builder.py    # Tests du prompt système
-    └── test_dialogue_engine.py   # Tests du moteur de dialogue (LLM/STT/TTS simulés)
+    ├── test_dialogue_engine.py   # Tests du moteur de dialogue (LLM/STT/TTS simulés)
+    └── test_avatar_controller.py # Tests des états de l'avatar
 
 ```
 
@@ -100,7 +101,7 @@ pytest -q
 
     [x] Étape 2b : Fiabilisation du moteur : TTS compatible avec une boucle asyncio (interface web), réponse de secours vocalisée, échec TTS non bloquant, tests du moteur et CI GitHub Actions.
 
-    [ ] Étape 3 : Intégration de l'avatar et synchronisation/réactivité.
+    [x] Étape 3 : Avatar « Frau Maria » en SVG animé en CSS : 4 états (repos, écoute, réflexion, parole), bouche synchronisée sur la durée estimée de la réponse.
 
     [ ] Étape 4 : Interface utilisateur complète (choix du niveau, chapitre, photo active, session orale).
 
