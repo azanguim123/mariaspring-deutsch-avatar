@@ -67,3 +67,13 @@ def test_chat_history_hides_system_prompt():
 def test_real_chapters_have_a1():
     chapters = app.load_all_chapters()
     assert app.chapter_choices(chapters, "A1")
+
+
+def test_every_level_has_a_chapter_with_photos():
+    chapters = app.load_all_chapters()
+    for level in app.LEVELS:
+        choices = app.chapter_choices(chapters, level)
+        assert choices, f"no chapter for {level}"
+        assert app.photo_choices(app.find_chapter(chapters, choices[0][1]))
+    ids = [c["id"] for c in chapters]
+    assert len(ids) == len(set(ids))

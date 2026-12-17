@@ -122,7 +122,9 @@ pytest -q
 
     [x] Étape 4 : Interface Gradio : choix niveau → chapitre → photo, micro ou texte, réponse vocale en lecture automatique, historique, avatar réactif. Prompt système passé en allemand (llama3.2 répondait en français).
 
-    [ ] Contenu : un chapitre par niveau (A1–B2) et photos thématiques dans assets/chapters/.
+    [x] Contenu : un chapitre par niveau – A1 Beim Arzt, A2 Wohnungssuche, B1 Arbeit und Bewerbung, B2 Umwelt und Nachhaltigkeit.
+
+    [ ] Photos thématiques (libres de droits) dans assets/chapters/ – en attendant, l'interface affiche la description et les questions de la photo.
 
     [ ] Feedback : résumé de fin de session (erreurs corrigées, vocabulaire utilisé).
 

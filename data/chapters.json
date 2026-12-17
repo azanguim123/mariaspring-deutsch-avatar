@@ -41,6 +41,137 @@
           ]
         }
       ]
+    },
+    {
+      "id": "a2_wohnungssuche",
+      "level": "A2",
+      "title": "Wohnungssuche (Chercher un logement)",
+      "objectives": [
+        "Décrire un appartement (pièces, taille, équipement)",
+        "Poser des questions sur le loyer et les charges",
+        "Comparer deux logements"
+      ],
+      "vocabulary": [
+        "die Wohnung",
+        "die Miete",
+        "die Nebenkosten",
+        "die Kaution",
+        "das Zimmer",
+        "der Balkon",
+        "möbliert",
+        "zentral gelegen"
+      ],
+      "grammar_focus": [
+        "Comparatif (größer, billiger als)",
+        "Prépositions de lieu avec datif (in der Küche, neben dem Bad)"
+      ],
+      "photos": [
+        {
+          "id": "photo_01",
+          "url": "/assets/chapters/a2/wohnung_wohnzimmer.jpg",
+          "description": "Un salon lumineux avec un canapé, une grande fenêtre et un balcon.",
+          "prompt_questions": [
+            "Wie findest du das Wohnzimmer?",
+            "Was steht neben dem Sofa?"
+          ]
+        },
+        {
+          "id": "photo_02",
+          "url": "/assets/chapters/a2/wohnung_besichtigung.jpg",
+          "description": "Un couple visite un appartement vide avec un agent immobilier.",
+          "prompt_questions": [
+            "Was fragen die Leute den Makler?",
+            "Wie viel kostet die Wohnung wohl?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b1_arbeit_bewerbung",
+      "level": "B1",
+      "title": "Arbeit und Bewerbung (Travail et candidature)",
+      "objectives": [
+        "Se présenter dans un entretien d'embauche",
+        "Parler de son expérience et de ses points forts",
+        "Justifier sa motivation pour un poste"
+      ],
+      "vocabulary": [
+        "das Vorstellungsgespräch",
+        "die Bewerbung",
+        "der Lebenslauf",
+        "die Stärke",
+        "die Erfahrung",
+        "sich bewerben um",
+        "verantwortlich für",
+        "teamfähig"
+      ],
+      "grammar_focus": [
+        "Subordonnées avec weil / dass (verbe en fin de phrase)",
+        "Parfait pour raconter son parcours"
+      ],
+      "photos": [
+        {
+          "id": "photo_01",
+          "url": "/assets/chapters/b1/bewerbung_gespraech.jpg",
+          "description": "Une candidate en entretien face à deux recruteurs autour d'une table.",
+          "prompt_questions": [
+            "Was fragen die Personalchefs wahrscheinlich?",
+            "Wie fühlt sich die Bewerberin?"
+          ]
+        },
+        {
+          "id": "photo_02",
+          "url": "/assets/chapters/b1/bewerbung_buero.jpg",
+          "description": "Une équipe travaille ensemble dans un bureau moderne avec des ordinateurs.",
+          "prompt_questions": [
+            "Möchtest du in so einem Büro arbeiten? Warum?",
+            "Was ist dir bei der Arbeit wichtig?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2_umwelt",
+      "level": "B2",
+      "title": "Umwelt und Nachhaltigkeit (Environnement et durabilité)",
+      "objectives": [
+        "Exprimer et nuancer son opinion",
+        "Discuter des avantages et inconvénients d'une mesure",
+        "Proposer des solutions"
+      ],
+      "vocabulary": [
+        "der Klimawandel",
+        "die Nachhaltigkeit",
+        "erneuerbare Energien",
+        "der Verzicht",
+        "die Mülltrennung",
+        "sich einsetzen für",
+        "einerseits … andererseits"
+      ],
+      "grammar_focus": [
+        "Connecteurs argumentatifs (einerseits … andererseits, trotzdem, deshalb)",
+        "Subjonctif II pour les hypothèses (Wenn ich … wäre, würde ich …)"
+      ],
+      "photos": [
+        {
+          "id": "photo_01",
+          "url": "/assets/chapters/b2/umwelt_windpark.jpg",
+          "description": "Des éoliennes dans un champ à côté d'un village.",
+          "prompt_questions": [
+            "Sollte man mehr Windräder bauen?",
+            "Welche Nachteile haben erneuerbare Energien?"
+          ]
+        },
+        {
+          "id": "photo_02",
+          "url": "/assets/chapters/b2/umwelt_fahrrad.jpg",
+          "description": "Des cyclistes et un tramway dans une rue de centre-ville sans voitures.",
+          "prompt_questions": [
+            "Wäre eine autofreie Innenstadt eine gute Idee?",
+            "Was würdest du in deiner Stadt ändern?"
+          ]
+        }
+      ]
     }
   ]
 }
