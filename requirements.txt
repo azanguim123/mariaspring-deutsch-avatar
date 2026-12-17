@@ -4,4 +4,4 @@ requests
 faster-whisper
 edge-tts
 sounddevice
-scipy
+scipygradio>=6,<7

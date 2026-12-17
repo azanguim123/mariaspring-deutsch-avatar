@@ -31,14 +31,15 @@ mariaspring-deutsch-avatar/
 ├── src/
 │   ├── __init__.py
 │   ├── config.py                 # Configuration et chemins du projet
-│   ├── prompt_builder.py         # Construction dynamique du prompt système
+│   ├── prompt_builder.py         # Prompt système (en allemand) construit selon chapitre et photo
 │   ├── dialogue_engine.py        # Pipeline oral (STT -> LLM -> TTS)
 │   ├── avatar_controller.py      # Avatar SVG animé (repos / écoute / réflexion / parole)
-│   └── app.py                    # Application principale [en cours]
+│   └── app.py                    # Interface web Gradio (niveau, chapitre, photo, dialogue oral)
 └── tests/
     ├── test_prompt_builder.py    # Tests du prompt système
     ├── test_dialogue_engine.py   # Tests du moteur de dialogue (LLM/STT/TTS simulés)
-    └── test_avatar_controller.py # Tests des états de l'avatar
+    ├── test_avatar_controller.py # Tests des états de l'avatar
+    └── test_app_logic.py         # Tests de la logique de l'interface
 
 ```
 
@@ -78,6 +79,22 @@ copy .env.example .env
 ollama pull llama3.2
 ```
 
+## Lancer l'interface web
+
+```powershell
+python -m src.app
+```
+
+Ouvrir http://127.0.0.1:7860 puis :
+1. choisir le **niveau**, le **chapitre** et la **photo** ;
+2. cliquer sur **Gespräch starten** : Frau Maria ouvre la conversation (texte + voix) ;
+3. répondre **au micro** (enregistrer puis arrêter) ou **par écrit**.
+
+L'avatar change d'état : vert = écoute, orange = réflexion, bleu avec bouche animée = parole.
+Port et hôte configurables avec `APP_PORT` et `APP_HOST`.
+
+> Qualité des corrections : avec `llama3.2` (3B), le dialogue reste fluide mais les corrections grammaticales sont parfois inexactes. Pour de meilleures corrections, utiliser un modèle plus grand, par ex. `OLLAMA_MODEL=llama3` (8B) dans `.env`.
+
 ## Lancer la démo (terminal)
 
 ```powershell
@@ -103,7 +120,7 @@ pytest -q
 
     [x] Étape 3 : Avatar « Frau Maria » en SVG animé en CSS : 4 états (repos, écoute, réflexion, parole), bouche synchronisée sur la durée estimée de la réponse.
 
-    [ ] Étape 4 : Interface utilisateur complète (choix du niveau, chapitre, photo active, session orale).
+    [x] Étape 4 : Interface Gradio : choix niveau → chapitre → photo, micro ou texte, réponse vocale en lecture automatique, historique, avatar réactif. Prompt système passé en allemand (llama3.2 répondait en français).
 
     [ ] Contenu : un chapitre par niveau (A1–B2) et photos thématiques dans assets/chapters/.
 
